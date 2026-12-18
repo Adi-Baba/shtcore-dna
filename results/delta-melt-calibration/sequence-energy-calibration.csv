@@ -1,0 +1,11 @@
+source,source_id,sequence,transition_class,fold,measured_free_energy_kcal_mol,measurement_sd_kcal_mol,raw_prediction_kcal_mol,raw_error_kcal_mol,parameter_sd_kcal_mol,combined_sd_kcal_mol,calibrated_prediction_kcal_mol,calibrated_error_kcal_mol
+Rangadurai2022-delta-melt-native-duplex,delta-melt:CGTGAACACGGC,CGTGAACACGGC,duplex_motif_two_state,0,-13.677957691,0.162127635,-13.135923889,0.542033802,0.916286932,0.930519807,-12.545385405,1.132572286
+Rangadurai2022-delta-melt-native-duplex,delta-melt:CGTGAATACGGC,CGTGAATACGGC,duplex_motif_two_state,1,-12.783118446,0.154520580,-11.690433889,1.092684558,0.916286932,0.929224597,-11.966818779,0.816299667
+Rangadurai2022-delta-melt-native-duplex,delta-melt:CGTGCAAACGGC,CGTGCAAACGGC,duplex_motif_two_state,2,-13.031524116,0.049244368,-13.615623889,-0.584099773,0.916286932,0.917609257,-12.832599570,0.198924546
+Rangadurai2022-delta-melt-native-duplex,delta-melt:CGTGCAGACGGC,CGTGCAGACGGC,duplex_motif_two_state,3,-11.836154697,0.109216712,-14.187803889,-2.351649191,0.916286932,0.922773012,-13.968179646,-2.132024949
+Rangadurai2022-delta-melt-native-duplex,delta-melt:CGTGCATACGGC,CGTGCATACGGC,duplex_motif_two_state,4,-13.071315394,0.103221807,-13.053028889,0.018286505,0.916286932,0.922082688,-12.726060704,0.345254691
+Rangadurai2022-delta-melt-native-duplex,delta-melt:CGTGGAAACGGC,CGTGGAAACGGC,duplex_motif_two_state,0,-13.060825904,0.083808883,-13.066373889,-0.005547984,0.916286932,0.920111770,-12.533042472,0.527783432
+Rangadurai2022-delta-melt-native-duplex,delta-melt:CGTGGATACGGC,CGTGGATACGGC,duplex_motif_two_state,1,-13.601280972,0.144294583,-12.503778889,1.097502084,0.916286932,0.927578928,-12.325559658,1.275721314
+Rangadurai2022-delta-melt-native-duplex,delta-melt:CGTGTAAACGGC,CGTGTAAACGGC,duplex_motif_two_state,2,-11.370020600,0.104021063,-11.970133889,-0.600113288,0.916286932,0.922172502,-12.683689213,-1.313668613
+Rangadurai2022-delta-melt-native-duplex,delta-melt:CGTGTACACGGC,CGTGTACACGGC,duplex_motif_two_state,3,-12.384710025,0.109393198,-12.853028889,-0.468318864,0.916286932,0.922793917,-12.993141891,-0.608431866
+Rangadurai2022-delta-melt-native-duplex,delta-melt:CGTGTATACGGC,CGTGTATACGGC,duplex_motif_two_state,4,-11.609510397,0.018314277,-11.407538889,0.201971508,0.916286932,0.916469942,-12.652198827,-1.042688430

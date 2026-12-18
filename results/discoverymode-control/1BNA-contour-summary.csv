@@ -1,0 +1,5 @@
+entry_id,control_class,axis_choice,slices,cell_size_A,max_k,multipass_fraction_k_ge_3,birth_events,death_events,merge_events,split_events,intersection_count,component_hit_count,apex_windows,twist_turns,axis_winding_turns
+1BNA,straight_duplex_control,Pca,32,0.50,2,0.000000,2,2,0,0,57,57,0,-0.015723472,-0.015728190
+1BNA,straight_duplex_control,Pca,64,0.25,2,0.000000,2,2,0,0,114,114,0,-0.016911105,-0.016913752
+1BNA,straight_duplex_control,RawAnisotropy,32,0.50,3,0.031250,4,4,0,0,49,46,1,0.022017601,0.022047382
+1BNA,straight_duplex_control,RawAnisotropy,64,0.25,3,0.031250,5,5,0,0,100,96,2,0.024144718,0.024147094

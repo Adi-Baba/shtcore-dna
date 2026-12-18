@@ -1,0 +1,2 @@
+entry=CATHER_TS5 chains=  traces=1 slices=64 max_k=16 interior_max_k=16 interior_multipass_fraction=0.375000
+residual entry=CATHER_TS5 chain=  windows=174 helical=18 fraction=0.1034

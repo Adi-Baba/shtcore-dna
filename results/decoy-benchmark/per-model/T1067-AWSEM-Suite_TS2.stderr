@@ -1,0 +1,2 @@
+entry=AWSEM-SUITE_TS2 chains=  traces=1 slices=64 max_k=14 interior_max_k=10 interior_multipass_fraction=0.625000
+residual entry=AWSEM-SUITE_TS2 chain=  windows=252 helical=61 fraction=0.2421

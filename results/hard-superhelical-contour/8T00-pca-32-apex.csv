@@ -1,0 +1,3 @@
+entry_id,window_index,max_k,slice_indices,strand_index,min_segment_index,max_segment_index,interval_count,component_hit_count,ambiguous_component_hit_count,event_kinds
+8T00,0,4,24|25|26,0,17,24,5,12,0,continuation|birth|isolated|merge
+8T00,0,4,24|25|26,1,2,8,7,12,0,continuation|birth|isolated|merge

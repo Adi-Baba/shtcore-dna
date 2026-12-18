@@ -1,0 +1,27 @@
+construct_id,sequence_available,replicate_count,control_class,source_figure,measurement_type,density_status,notes
+template1,false,70,homogeneous_template,Figure_1d,measured_plectoneme_density,missing_numeric_table,replicate count from caption
+template2,false,120,heterogeneous_template,Figure_1d,measured_plectoneme_density,missing_numeric_table,replicate count from caption
+SeqA,true,43,at_insert,Figure_2b,measured_plectoneme_density,missing_numeric_table,400-bp insert
+SeqB,true,31,at_insert,Figure_2b,measured_plectoneme_density,missing_numeric_table,500-bp insert
+SeqC,true,42,at_insert,Figure_2b,measured_plectoneme_density,missing_numeric_table,1-kb insert
+seqCopy,true,45,copy_control,Figure_2d,measured_plectoneme_density,missing_numeric_table,sequence-copy construct
+seqCopy A-G mutation,true,34,mutation_control,Figure_2d,measured_plectoneme_density,missing_numeric_table,poly(A)-tract A-G mutation
+seqCopy A-T mutation,true,42,mutation_control,Figure_2d,measured_plectoneme_density,missing_numeric_table,poly(A)-tract A-T mutation
+SeqB -base shuffle,true,24,shuffle_control,Figure_2f,measured_plectoneme_density,missing_numeric_table,base shuffle
+SeqB -AT-tracts shuffle,true,26,shuffle_control,Figure_2f,measured_plectoneme_density,missing_numeric_table,AT-tracts shuffle
+AT-0.25 kb,true,15,at_insert_length_series,Figure_2_supplement_1d,measured_plectoneme_density,missing_numeric_table,250-bp insert
+AT-0.5 kb,true,21,at_insert_length_series,Figure_2_supplement_1d,measured_plectoneme_density,missing_numeric_table,500-bp insert
+AT- 1kb,true,43,at_insert_length_series,Figure_2_supplement_1d,measured_plectoneme_density,missing_numeric_table,1-kb insert; ID preserves Supplementary file 2 spacing
+AT- 3 kb,true,21,at_insert_length_series,Figure_2_supplement_1d,measured_plectoneme_density,missing_numeric_table,3-kb insert; ID preserves Supplementary file 2 spacing
+AT-3.9 kb,false,22,at_insert_length_series,Figure_2_supplement_1d,measured_plectoneme_density,missing_numeric_table,3.9-kb construct sequence not in Supplementary file 2
+SeqB 150mM NaCl,false,18,salt_control,Figure_2_supplement_1f,measured_plectoneme_density,missing_numeric_table,ionic-strength control
+curved250,true,37,curvature_design,Figure_3f,measured_plectoneme_density,missing_numeric_table,designed 250-bp curved insert
+flat500,false,21,flat_control,Figure_3f,measured_plectoneme_density,missing_numeric_table,500-bp flat insert
+curve75-1,false,36,curvature_design,Figure_3g,measured_plectoneme_density,missing_numeric_table,75-bp curved insert
+curve75-2,false,26,curvature_design,Figure_3g,measured_plectoneme_density,missing_numeric_table,75-bp curved insert
+flat75-1,false,21,flat_control,Figure_3h,measured_plectoneme_density,missing_numeric_table,75-bp flat insert
+flat75-2,false,20,flat_control,Figure_3h,measured_plectoneme_density,missing_numeric_table,75-bp flat insert
+GCcurve1,false,52,gc_curvature_design,Figure_3i,measured_plectoneme_density,missing_numeric_table,GC-rich curved sequence
+GCcurve2,false,29,gc_curvature_design,Figure_3i,measured_plectoneme_density,missing_numeric_table,GC-rich curved sequence
+TSS- rrsB,true,26,tss_construct,Figure_4d,measured_plectoneme_density,missing_numeric_table,E. coli rrsB promoter construct; ID preserves Supplementary file 2 spacing
+TSS- polA,true,17,tss_construct,Figure_4d,measured_plectoneme_density,missing_numeric_table,E. coli polA promoter construct; ID preserves Supplementary file 2 spacing

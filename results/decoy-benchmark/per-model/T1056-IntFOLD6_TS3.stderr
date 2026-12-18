@@ -1,0 +1,2 @@
+entry=INTFOLD6_TS3 chains=  traces=1 slices=64 max_k=12 interior_max_k=12 interior_multipass_fraction=0.656250
+residual entry=INTFOLD6_TS3 chain=  windows=174 helical=33 fraction=0.1897

@@ -1,0 +1,5 @@
+entry_id,window_index,max_k,slice_indices,strand_index,min_segment_index,max_segment_index,interval_count,component_hit_count,ambiguous_component_hit_count,event_kinds
+8SZW,0,9,11,0,6,23,4,6,0,birth|isolated|continuation
+8SZW,0,9,11,1,5,8,2,6,0,birth|isolated|continuation
+8SZW,1,9,13|14,0,5,24,8,16,0,continuation|birth|death
+8SZW,1,9,13|14,1,5,20,10,16,0,continuation|birth|death

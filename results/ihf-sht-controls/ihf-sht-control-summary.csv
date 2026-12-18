@@ -1,0 +1,4 @@
+entry_id,structure_role,auth_chains,canonical_chains,slices,cell_size_A,max_k,mean_k,multipass_fraction_k_ge_3,contour_intersections,component_hits,birth_events,death_events,merge_events,split_events,apex_windows,apex_contour_windows,delta_wr_status,trajectory_status
+1IHF,IHF-bound duplex,C,D,A:B,16,0.500000,5,2.437500,0.500000,41,31,5,4,4,2,1,"s0:23-31;s1:0-6",not_identifiable_no_matched_straight_control,static_structure_only
+5J0N,IHF/integrase-bound long DNA duplex,A,B,A:B,32,0.500000,17,5.812500,0.968750,186,179,7,12,21,24,1,"s0:3-172;s1:113-137",not_identifiable_no_matched_straight_control,static_structure_only
+5J0O,protein-bent short-DNA control,T,P,B:C,16,0.500000,4,1.500000,0.062500,25,25,5,5,0,0,1,"s0:9-14;s1:2-2",not_identifiable_no_matched_straight_control,static_structure_only

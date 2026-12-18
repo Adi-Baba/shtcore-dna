@@ -1,0 +1,2 @@
+source,n,folds,n_with_measurement_sd,raw_test_bias_kcal_mol,raw_test_mae_kcal_mol,raw_test_rmse_kcal_mol,calibrated_test_bias_kcal_mol,calibrated_test_mae_kcal_mol,calibrated_test_rmse_kcal_mol,raw_parameter_interval_coverage,raw_combined_interval_coverage
+Fish2007-DSC,10,5,10,-4.442147562,5.663117457,7.301689948,-0.163109700,3.435964560,4.271503589,0.400000000,0.400000000

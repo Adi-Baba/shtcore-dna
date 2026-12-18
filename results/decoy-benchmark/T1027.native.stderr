@@ -1,0 +1,2 @@
+entry=T1027 chains=  traces=1 slices=64 max_k=18 interior_max_k=18 interior_multipass_fraction=1.000000
+residual entry=T1027 chain=  windows=156 helical=59 fraction=0.3782

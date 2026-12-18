@@ -1,0 +1,9 @@
+entry,chain,residue_count,required_minimum_bp,default_window_min_bp,default_window_max_bp,tangent_span_bp,curvature_baseline_status,reason
+8SZW,F,27,130,40,120,10,blocked_short_sequence,local deposited fragment is shorter than paper baseline window family
+8SZW,G,24,130,40,120,10,blocked_short_sequence,local deposited fragment is shorter than paper baseline window family
+8T02,F,26,130,40,120,10,blocked_short_sequence,local deposited fragment is shorter than paper baseline window family
+8T02,G,23,130,40,120,10,blocked_short_sequence,local deposited fragment is shorter than paper baseline window family
+8T00,E,26,130,40,120,10,blocked_short_sequence,local deposited fragment is shorter than paper baseline window family
+8T00,F,26,130,40,120,10,blocked_short_sequence,local deposited fragment is shorter than paper baseline window family
+1ZYF,A,12,130,40,120,10,blocked_short_sequence,local deposited fragment is shorter than paper baseline window family
+1ZYF,B,12,130,40,120,10,blocked_short_sequence,local deposited fragment is shorter than paper baseline window family

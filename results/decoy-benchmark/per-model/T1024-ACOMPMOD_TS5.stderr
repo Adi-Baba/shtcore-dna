@@ -1,0 +1,2 @@
+entry=ACOMPMOD_TS5 chains=  traces=1 slices=64 max_k=17 interior_max_k=17 interior_multipass_fraction=1.000000
+residual entry=ACOMPMOD_TS5 chain=  windows=396 helical=184 fraction=0.4646

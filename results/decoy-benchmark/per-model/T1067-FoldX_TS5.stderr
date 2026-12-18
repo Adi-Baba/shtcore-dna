@@ -1,0 +1,2 @@
+entry=FOLDX_TS5 chains=  traces=1 slices=64 max_k=17 interior_max_k=17 interior_multipass_fraction=0.250000
+residual entry=FOLDX_TS5 chain=  windows=252 helical=84 fraction=0.3333

@@ -1,0 +1,3 @@
+thread_id,nodes,span_slices,slope_turns_per_angstrom,linearity_r2,helical_class,converged,slope_coarse,orbit_slope,orbit_r2,orbit_radius,orbit_class,orbit_converged
+0,128,128,-0.001220,0.796882,false,true,-0.001222,-0.013237,0.803003,3.133942,false,true
+1,127,127,0.001674,0.742744,false,true,0.001638,-0.013417,0.868330,3.369544,false,true

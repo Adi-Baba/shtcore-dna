@@ -1,0 +1,11 @@
+source,sequence,measured_minus_delta_g37_kcal_mol,measurement_sd_kcal_mol,temperature_k,sodium_molar,transition_class,source_id
+Rangadurai2022-delta-melt-native-duplex,CGTGAACACGGC,13.677957691232,0.162127634622,310.150000000000,0.100000000000,duplex_motif_two_state,delta-melt:CGTGAACACGGC
+Rangadurai2022-delta-melt-native-duplex,CGTGAATACGGC,12.783118446391,0.154520580200,310.150000000000,0.100000000000,duplex_motif_two_state,delta-melt:CGTGAATACGGC
+Rangadurai2022-delta-melt-native-duplex,CGTGCAAACGGC,13.031524115840,0.049244367893,310.150000000000,0.100000000000,duplex_motif_two_state,delta-melt:CGTGCAAACGGC
+Rangadurai2022-delta-melt-native-duplex,CGTGCAGACGGC,11.836154697337,0.109216711578,310.150000000000,0.100000000000,duplex_motif_two_state,delta-melt:CGTGCAGACGGC
+Rangadurai2022-delta-melt-native-duplex,CGTGCATACGGC,13.071315394210,0.103221807212,310.150000000000,0.100000000000,duplex_motif_two_state,delta-melt:CGTGCATACGGC
+Rangadurai2022-delta-melt-native-duplex,CGTGGAAACGGC,13.060825904352,0.083808883439,310.150000000000,0.100000000000,duplex_motif_two_state,delta-melt:CGTGGAAACGGC
+Rangadurai2022-delta-melt-native-duplex,CGTGGATACGGC,13.601280972353,0.144294583304,310.150000000000,0.100000000000,duplex_motif_two_state,delta-melt:CGTGGATACGGC
+Rangadurai2022-delta-melt-native-duplex,CGTGTAAACGGC,11.370020600394,0.104021062939,310.150000000000,0.100000000000,duplex_motif_two_state,delta-melt:CGTGTAAACGGC
+Rangadurai2022-delta-melt-native-duplex,CGTGTACACGGC,12.384710024689,0.109393198394,310.150000000000,0.100000000000,duplex_motif_two_state,delta-melt:CGTGTACACGGC
+Rangadurai2022-delta-melt-native-duplex,CGTGTATACGGC,11.609510396849,0.018314277413,310.150000000000,0.100000000000,duplex_motif_two_state,delta-melt:CGTGTATACGGC

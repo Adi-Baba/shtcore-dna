@@ -1,0 +1,2 @@
+entry=FOLDX_TS4 chains=  traces=1 slices=64 max_k=16 interior_max_k=16 interior_multipass_fraction=1.000000
+residual entry=FOLDX_TS4 chain=  windows=396 helical=284 fraction=0.7172

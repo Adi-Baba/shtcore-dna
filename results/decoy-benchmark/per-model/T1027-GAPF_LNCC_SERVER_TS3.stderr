@@ -1,0 +1,2 @@
+entry=GAPF_LNCC_SERVER_TS3 chains=  traces=1 slices=64 max_k=10 interior_max_k=10 interior_multipass_fraction=0.718750
+residual entry=GAPF_LNCC_SERVER_TS3 chain=  windows=156 helical=48 fraction=0.3077

@@ -1,0 +1,5 @@
+entry_id,window_index,max_k,slice_indices,strand_index,min_segment_index,max_segment_index,interval_count,component_hit_count,ambiguous_component_hit_count,event_kinds
+1ZYF,0,5,4|5,0,2,5,4,8,0,death|birth|continuation
+1ZYF,0,5,4|5,1,1,9,4,8,0,death|birth|continuation
+1ZYF,1,5,23|24|25|26,0,0,10,10,18,0,continuation|birth|death
+1ZYF,1,5,23|24|25|26,1,4,7,8,18,0,continuation|birth|death

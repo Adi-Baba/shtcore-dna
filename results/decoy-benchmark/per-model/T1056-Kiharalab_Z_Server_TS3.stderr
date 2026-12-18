@@ -1,0 +1,2 @@
+entry=KIHARALAB_Z_SERVER_TS3 chains=  traces=1 slices=64 max_k=16 interior_max_k=16 interior_multipass_fraction=1.000000
+residual entry=KIHARALAB_Z_SERVER_TS3 chain=  windows=174 helical=20 fraction=0.1149

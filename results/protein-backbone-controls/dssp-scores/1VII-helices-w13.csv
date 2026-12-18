@@ -1,0 +1,4 @@
+entry,chain,helix_start,helix_end,length,residues_in_trace,called,detected
+1VII,A,44,48,5,5,0,false
+1VII,A,55,58,4,4,0,false
+1VII,A,63,72,10,10,10,true

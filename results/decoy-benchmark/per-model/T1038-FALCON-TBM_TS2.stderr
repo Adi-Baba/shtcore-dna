@@ -1,0 +1,2 @@
+entry=FALCON-TBM_TS2 chains=  traces=1 slices=64 max_k=23 interior_max_k=23 interior_multipass_fraction=0.843750
+residual entry=FALCON-TBM_TS2 chain=  windows=187 helical=10 fraction=0.0535

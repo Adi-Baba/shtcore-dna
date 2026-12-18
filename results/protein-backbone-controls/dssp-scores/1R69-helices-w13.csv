@@ -1,0 +1,6 @@
+entry,chain,helix_start,helix_end,length,residues_in_trace,called,detected
+1R69,A,2,12,11,11,5,false
+1R69,A,17,24,8,8,0,false
+1R69,A,28,35,8,8,0,false
+1R69,A,45,51,7,7,0,false
+1R69,A,56,61,6,6,0,false

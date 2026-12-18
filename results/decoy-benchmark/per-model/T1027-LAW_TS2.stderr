@@ -1,0 +1,2 @@
+entry=LAW_TS2 chains=  traces=1 slices=64 max_k=13 interior_max_k=12 interior_multipass_fraction=0.750000
+residual entry=LAW_TS2 chain=  windows=156 helical=69 fraction=0.4423

@@ -1,0 +1,2 @@
+entry=CAO-SERVER_TS3 chains=  traces=1 slices=64 max_k=12 interior_max_k=10 interior_multipass_fraction=0.937500
+residual entry=CAO-SERVER_TS3 chain=  windows=174 helical=43 fraction=0.2471

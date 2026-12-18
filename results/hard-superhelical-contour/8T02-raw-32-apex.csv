@@ -1,0 +1,3 @@
+entry_id,window_index,max_k,slice_indices,strand_index,min_segment_index,max_segment_index,interval_count,component_hit_count,ambiguous_component_hit_count,event_kinds
+8T02,0,10,17,0,4,24,4,8,0,continuation|death|birth
+8T02,0,10,17,1,0,17,4,8,0,continuation|death|birth

@@ -1,0 +1,2 @@
+entry=AWSEM-CHEN_TS5 chains=  traces=1 slices=64 max_k=9 interior_max_k=9 interior_multipass_fraction=1.000000
+residual entry=AWSEM-CHEN_TS5 chain=  windows=129 helical=10 fraction=0.0775

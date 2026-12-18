@@ -1,0 +1,160 @@
+{
+  "cohort": {
+    "dna_only_ok": 631,
+    "events_outside_interior": 795,
+    "events_total": 1139,
+    "kink_inside_interior": 1126,
+    "kink_present_dna_validation": 272,
+    "kink_present_ok": 3386,
+    "kink_present_protein_validation": 1420,
+    "protein_ok": 2882,
+    "skip_reasons": {
+      "centerline_error: kink centerline needs at least two paired residues": 6,
+      "kink_error: kink analysis needs at least four paired residues": 35,
+      "structure_error: automatic selection requires exactly two DNA chains; found 0": 24,
+      "structure_error: automatic selection requires exactly two DNA chains; found 1": 789,
+      "structure_error: automatic selection requires exactly two DNA chains; found 10": 3,
+      "structure_error: automatic selection requires exactly two DNA chains; found 11": 4,
+      "structure_error: automatic selection requires exactly two DNA chains; found 12": 16,
+      "structure_error: automatic selection requires exactly two DNA chains; found 120": 1,
+      "structure_error: automatic selection requires exactly two DNA chains; found 16": 2,
+      "structure_error: automatic selection requires exactly two DNA chains; found 162": 1,
+      "structure_error: automatic selection requires exactly two DNA chains; found 192": 1,
+      "structure_error: automatic selection requires exactly two DNA chains; found 195": 1,
+      "structure_error: automatic selection requires exactly two DNA chains; found 24": 3,
+      "structure_error: automatic selection requires exactly two DNA chains; found 3": 396,
+      "structure_error: automatic selection requires exactly two DNA chains; found 37": 1,
+      "structure_error: automatic selection requires exactly two DNA chains; found 4": 931,
+      "structure_error: automatic selection requires exactly two DNA chains; found 455": 1,
+      "structure_error: automatic selection requires exactly two DNA chains; found 5": 16,
+      "structure_error: automatic selection requires exactly two DNA chains; found 6": 128,
+      "structure_error: automatic selection requires exactly two DNA chains; found 60": 5,
+      "structure_error: automatic selection requires exactly two DNA chains; found 7": 15,
+      "structure_error: automatic selection requires exactly two DNA chains; found 8": 94,
+      "structure_error: automatic selection requires exactly two DNA chains; found 9": 5,
+      "structure_error: no ATOM records": 8
+    },
+    "split_discovery": 1758,
+    "split_validation": 1755,
+    "structures_ok": 3513,
+    "structures_skipped": 2486,
+    "structures_total": 5999
+  },
+  "discovery_descriptive": {
+    "bootstrap_reps": 5000,
+    "ci_high": -0.039288051581717616,
+    "ci_low": -0.09434946957739908,
+    "clusters": 1391,
+    "effect": -0.06045609872790747,
+    "events": 435,
+    "near": 18,
+    "null": 0.10183540907273506,
+    "observed": 0.041379310344827586,
+    "structures_with_events": 126
+  },
+  "dna_only_control_validation": {
+    "bootstrap_reps": 5000,
+    "ci_high": 0.5882352941176471,
+    "ci_low": 0.12745098039215683,
+    "clusters": 272,
+    "effect": 0.34948466566113623,
+    "events": 9,
+    "near": 6,
+    "null": 0.3171820010055304,
+    "observed": 0.6666666666666666,
+    "structures_with_events": 4
+  },
+  "interaction": {
+    "available": true,
+    "ci_high": -0.20698403845664556,
+    "ci_low": -0.6825724149450049,
+    "effect": -0.4231797689833465
+  },
+  "limits": {
+    "bootstrap_reps": 5000,
+    "min_effect": 0.1,
+    "min_events": 40,
+    "min_structures": 40,
+    "permutation_reps": 20000
+  },
+  "near_residues": 3,
+  "permutation": {
+    "p_value": 1.0,
+    "reps": 20000
+  },
+  "posthoc": {
+    "boundary_corrected_null": {
+      "bootstrap_reps": 5000,
+      "ci_high": 0.021006080721912256,
+      "ci_low": -0.18029037592956948,
+      "clusters": 1420,
+      "effect": -0.05009704692912831,
+      "events": 686,
+      "near": 53,
+      "null": 0.1273565221477872,
+      "observed": 0.07725947521865889,
+      "structures_with_events": 100
+    },
+    "circular_shift_p": 0.7937103144842758,
+    "interior_mapped_events": {
+      "bootstrap_reps": 5000,
+      "ci_high": 0.12752647692869484,
+      "ci_low": -0.12523388350432618,
+      "clusters": 1420,
+      "effect": -0.0045330494023845536,
+      "events": 179,
+      "near": 36,
+      "null": 0.20565036783813875,
+      "observed": 0.2011173184357542,
+      "structures_with_events": 66
+    },
+    "long_with_interior_kink": {
+      "bootstrap_reps": 5000,
+      "ci_high": -0.024284557402462284,
+      "ci_low": -0.11177628042348832,
+      "clusters": 423,
+      "effect": -0.06398793332045055,
+      "events": 152,
+      "near": 6,
+      "null": 0.10346161753097687,
+      "observed": 0.039473684210526314,
+      "structures_with_events": 64
+    },
+    "long_with_interior_kink_structures": 423
+  },
+  "power": {
+    "events": 686,
+    "min_events": 40,
+    "min_structures": 40,
+    "passes": true,
+    "structures": 1420
+  },
+  "primary_validation_protein": {
+    "bootstrap_reps": 5000,
+    "ci_high": -0.0054903734235695525,
+    "ci_low": -0.19902452631085957,
+    "clusters": 1420,
+    "effect": -0.07369510332221033,
+    "events": 686,
+    "near": 53,
+    "null": 0.15095457854086922,
+    "observed": 0.07725947521865889,
+    "structures_with_events": 100
+  },
+  "prominence_dna_validation": {
+    "ci_high": 23.236113942987448,
+    "ci_low": 17.32130537,
+    "median": 19.743030373,
+    "structures": 272
+  },
+  "prominence_protein_validation": {
+    "ci_high": 18.107236116,
+    "ci_low": 16.374787538,
+    "median": 17.190004772,
+    "structures": 1420
+  },
+  "protein_specific": "not_assessed",
+  "protocol": "docs/kink-lineage-study.md",
+  "seed": 20261204,
+  "verdict": "FAIL"
+}

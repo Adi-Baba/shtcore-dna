@@ -1,0 +1,2 @@
+entry=MUFOLD2_TS1 chains=  traces=1 slices=64 max_k=5 interior_max_k=3 interior_multipass_fraction=0.125000
+residual entry=MUFOLD2_TS1 chain=  windows=156 helical=74 fraction=0.4744

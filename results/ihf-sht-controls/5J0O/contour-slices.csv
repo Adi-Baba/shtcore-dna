@@ -1,0 +1,17 @@
+entry_id,axis_choice,slice_index,height_angstrom,k,intersection_count,component_hit_count,ambiguous_component_hit_count,event_kinds,contour_intervals
+5J0O,Pca,0,-13.559258442,1,1,1,0,birth,s0:0-1@0.118384
+5J0O,Pca,1,-10.340714139,1,1,1,0,continuation,s0:0-1@0.743759
+5J0O,Pca,2,-7.122169836,1,1,1,0,death,s0:1-2@0.522197
+5J0O,Pca,3,-3.903625534,1,1,1,0,birth,s0:3-4@0.675380
+5J0O,Pca,4,-0.685081231,1,1,1,0,continuation,s0:4-5@0.706899
+5J0O,Pca,5,2.533463072,1,1,1,0,continuation,s0:5-6@0.402023
+5J0O,Pca,6,5.752007375,1,1,1,0,continuation,s0:6-7@0.036265
+5J0O,Pca,7,8.970551677,2,2,2,0,continuation|birth,s0:6-7@0.632174;s1:8-9@0.822809
+5J0O,Pca,8,12.189095980,2,2,2,0,continuation|death,s0:7-8@0.234297;s1:8-9@0.222920
+5J0O,Pca,9,15.407640283,2,4,4,0,continuation|isolated,s0:7-8@0.846445;s1:4-5@0.922706;s1:5-6@0.340821;s1:6-7@0.242841
+5J0O,Pca,10,18.626184586,2,2,2,0,continuation|birth,s0:8-9@0.563964;s1:3-4@0.137894
+5J0O,Pca,11,21.844728888,4,4,4,0,death|continuation|isolated|birth,s0:9-10@0.576901;s0:12-13@0.199267;s0:14-15@0.085408;s1:2-3@0.470950
+5J0O,Pca,12,25.063273191,2,1,1,0,continuation|death,s1:1-2@0.884330
+5J0O,Pca,13,28.281817494,1,1,1,0,continuation,s1:1-2@0.338822
+5J0O,Pca,14,31.500361797,1,1,1,0,continuation,s1:0-1@0.758391
+5J0O,Pca,15,34.718906099,1,1,1,0,death,s1:0-1@0.120713

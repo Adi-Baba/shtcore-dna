@@ -1,0 +1,2 @@
+entry=T1024 chains=  traces=1 slices=64 max_k=27 interior_max_k=27 interior_multipass_fraction=1.000000
+residual entry=T1024 chain=  windows=379 helical=289 fraction=0.7625

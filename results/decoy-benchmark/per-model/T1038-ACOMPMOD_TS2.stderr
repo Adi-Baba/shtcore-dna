@@ -1,0 +1,2 @@
+entry=ACOMPMOD_TS2 chains=  traces=1 slices=64 max_k=13 interior_max_k=13 interior_multipass_fraction=0.687500
+residual entry=ACOMPMOD_TS2 chain=  windows=187 helical=21 fraction=0.1123

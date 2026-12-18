@@ -1,0 +1,9 @@
+model,cohort,train_source,evaluated_source,count,brier_score,accuracy_at_half,expected_calibration_error,interval_coverage,bootstrap_brier_low,bootstrap_brier_high,bootstrap_accuracy_low,bootstrap_accuracy_high,status,note
+sequence_gc_only,group_holdout,Sahrhage2024-Guo2014-CD4,Sahrhage2024-Guo2014-CD4,4,0.34344633,0.00000000,0.58598506,0.00000000,0.33325819,0.35105364,0.00000000,0.00000000,ok,sequence-only baseline; no SHT/protein feature claim
+sequence_gc_only,external_replication,Sahrhage2024-Guo2014-CD4,NucleosomeExplorer-S288c-chrII,8,0.26406498,0.50000000,0.20789633,0.50000000,0.18933190,0.34251819,0.12500000,0.87500000,ok,sequence-only baseline; no SHT/protein feature claim
+sequence_nn_energy_only,group_holdout,Sahrhage2024-Guo2014-CD4,Sahrhage2024-Guo2014-CD4,4,0.32982893,0.00000000,0.57400090,0.00000000,0.30791871,0.34716549,0.00000000,0.00000000,ok,sequence-only baseline; no SHT/protein feature claim
+sequence_nn_energy_only,external_replication,Sahrhage2024-Guo2014-CD4,NucleosomeExplorer-S288c-chrII,8,0.26841484,0.50000000,0.21489553,0.50000000,0.19688286,0.34807650,0.12500000,0.87500000,ok,sequence-only baseline; no SHT/protein feature claim
+sequence_gc_plus_nn,group_holdout,Sahrhage2024-Guo2014-CD4,Sahrhage2024-Guo2014-CD4,4,0.31631573,0.00000000,0.56182014,0.00000000,0.28661589,0.33954306,0.00000000,0.00000000,ok,sequence-only baseline; no SHT/protein feature claim
+sequence_gc_plus_nn,external_replication,Sahrhage2024-Guo2014-CD4,NucleosomeExplorer-S288c-chrII,8,0.27219164,0.50000000,0.22175874,0.50000000,0.20094452,0.35477507,0.12500000,0.87500000,ok,sequence-only baseline; no SHT/protein feature claim
+sht_geometry,all,Sahrhage2024-Guo2014-CD4,all,0,,,,,,,,,not_evaluable,not evaluable: cohort has sequences/labels but no C4' coordinates
+protein_interface,all,Sahrhage2024-Guo2014-CD4,all,0,,,,,,,,,not_evaluable,not evaluable: cohort has no protein coordinates or interface labels

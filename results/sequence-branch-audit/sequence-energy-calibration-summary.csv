@@ -1,0 +1,2 @@
+source,n,folds,n_with_measurement_sd,raw_test_bias_kcal_mol,raw_test_mae_kcal_mol,raw_test_rmse_kcal_mol,calibrated_test_bias_kcal_mol,calibrated_test_mae_kcal_mol,calibrated_test_rmse_kcal_mol,raw_parameter_interval_coverage,raw_combined_interval_coverage
+SantaLucia1996-Table2,40,5,0,0.042749875,0.339495625,0.454882118,0.010564855,0.367938772,0.490072485,1.000000000,

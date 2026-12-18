@@ -1,0 +1,2 @@
+source_id,source_title,labels_status,binning,constructs_and_controls,raw_data_location,model_code_location,source_audit,required_next_action
+eLife36557,DNA sequence encodes the position of DNA supercoils,not_in_public_machine_readable_assets,250_bp,sequence variants AT-rich inserts mutation controls relaxed nicked controls,available_from_corresponding_authors,https://github.com/kahutia/Plectoneme_prediction,results/external-plectoneme-source-audit.csv,request raw density tables and replicate metadata

@@ -1,0 +1,4 @@
+entry,chain,helix_start,helix_end,length,residues_in_trace,called,detected
+1HDD,C,12,22,11,11,3,false
+1HDD,C,28,38,11,11,0,false
+1HDD,C,44,57,14,14,13,true

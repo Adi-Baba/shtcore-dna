@@ -1,0 +1,6 @@
+{
+  "8SZW": {"title": "Reconstituted E. coli RNA polymerase post-termination complex on negatively-supercoiled DNA: open duplex DNA (rPTCo)", "resolution": [3.8], "chain_ids": ["F", "G"]},
+  "8T02": {"title": "Reconstituted E. coli RNA polymerase post-termination complex on negatively-supercoiled DNA: unwinding duplex DNA (rPTCi)", "resolution": [3.8], "chain_ids": ["F", "G"]},
+  "8T00": {"title": "Reconstituted E. coli RNA polymerase post-termination complex on negatively-supercoiled DNA: closed duplex DNA (rPTCc)", "resolution": [3.8], "chain_ids": ["E", "F"]},
+  "1ZYF": {"title": "Structure of a Supercoiling Responsive DNA Site", "resolution": [2.6], "chain_ids": ["A", "B"]}
+}

@@ -1,0 +1,2 @@
+entry=MASS_TS3 chains=  traces=1 slices=64 max_k=16 interior_max_k=15 interior_multipass_fraction=0.687500
+residual entry=MASS_TS3 chain=  windows=174 helical=29 fraction=0.1667

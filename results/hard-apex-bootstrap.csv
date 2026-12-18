@@ -1,0 +1,2 @@
+metric,n,estimate,ci_low,ci_high
+mean_spearman_axis_vs_low_energy,2,0.21483305966064586,0.021346469622331693,0.40831964969896006

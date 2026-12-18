@@ -1,0 +1,1 @@
+spearman target=POOLED n=200 rho=-0.1920 ci=[-0.3182,-0.0605] verdict=supports

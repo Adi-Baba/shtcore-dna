@@ -1,0 +1,2 @@
+source,n,folds,n_with_measurement_sd,raw_test_bias_kcal_mol,raw_test_mae_kcal_mol,raw_test_rmse_kcal_mol,calibrated_test_bias_kcal_mol,calibrated_test_mae_kcal_mol,calibrated_test_rmse_kcal_mol,raw_parameter_interval_coverage,raw_combined_interval_coverage
+Rangadurai2022-delta-melt-native-duplex,10,5,10,-0.105725064,0.696220756,0.958348249,-0.080025792,0.939336979,1.083628222,0.900000000,0.900000000

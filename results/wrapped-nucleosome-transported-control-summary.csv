@@ -1,0 +1,3 @@
+estimand,n,mean_turns,ci_low,ci_high
+transported_open_delta,10,1.326217,1.123543,1.499466
+transported_centerline_delta,10,0.062389,-4.807035,4.734935

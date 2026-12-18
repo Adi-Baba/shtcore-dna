@@ -1,0 +1,2 @@
+entry=BAKER-ROBETTA_TS3 chains=  traces=1 slices=64 max_k=15 interior_max_k=15 interior_multipass_fraction=0.718750
+residual entry=BAKER-ROBETTA_TS3 chain=  windows=167 helical=29 fraction=0.1737

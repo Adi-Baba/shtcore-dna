@@ -1,0 +1,2 @@
+entry=BAKER-ROSETTASERVER_TS2 chains=  traces=1 slices=64 max_k=12 interior_max_k=12 interior_multipass_fraction=1.000000
+residual entry=BAKER-ROSETTASERVER_TS2 chain=  windows=187 helical=10 fraction=0.0535

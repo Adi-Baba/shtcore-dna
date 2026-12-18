@@ -1,0 +1,2 @@
+entry=T1038 chains=  traces=1 slices=64 max_k=11 interior_max_k=11 interior_multipass_fraction=1.000000
+residual entry=T1038 chain=  windows=178 helical=20 fraction=0.1124

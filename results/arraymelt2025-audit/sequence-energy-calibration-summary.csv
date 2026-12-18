@@ -1,0 +1,2 @@
+source,n,folds,n_with_measurement_sd,raw_test_bias_kcal_mol,raw_test_mae_kcal_mol,raw_test_rmse_kcal_mol,calibrated_test_bias_kcal_mol,calibrated_test_mae_kcal_mol,calibrated_test_rmse_kcal_mol,raw_parameter_interval_coverage,raw_combined_interval_coverage
+ArrayMelt2025-External,26,5,26,-23.605798867,23.605798867,25.324522414,0.002148741,0.351227449,0.502765176,0.000000000,0.000000000

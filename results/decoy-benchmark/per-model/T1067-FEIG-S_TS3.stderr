@@ -1,0 +1,2 @@
+entry=FEIG-S_TS3 chains=  traces=1 slices=64 max_k=15 interior_max_k=15 interior_multipass_fraction=0.968750
+residual entry=FEIG-S_TS3 chain=  windows=252 helical=82 fraction=0.3254

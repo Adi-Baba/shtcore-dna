@@ -1,0 +1,2 @@
+entry=3D-JIGSAW-SWARMLOOP_TS1 chains=  traces=1 slices=64 max_k=13 interior_max_k=13 interior_multipass_fraction=0.781250
+residual entry=3D-JIGSAW-SWARMLOOP_TS1 chain=  windows=252 helical=55 fraction=0.2183

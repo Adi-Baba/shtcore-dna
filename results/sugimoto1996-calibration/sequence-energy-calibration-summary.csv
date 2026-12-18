@@ -1,0 +1,2 @@
+source,n,folds,n_with_measurement_sd,raw_test_bias_kcal_mol,raw_test_mae_kcal_mol,raw_test_rmse_kcal_mol,calibrated_test_bias_kcal_mol,calibrated_test_mae_kcal_mol,calibrated_test_rmse_kcal_mol,raw_parameter_interval_coverage,raw_combined_interval_coverage
+Sugimoto1996-Table2,49,5,49,-0.066818163,0.289853673,0.382366676,-0.007018739,0.308622280,0.389051901,1.000000000,1.000000000

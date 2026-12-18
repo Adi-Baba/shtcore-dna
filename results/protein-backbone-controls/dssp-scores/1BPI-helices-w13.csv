@@ -1,0 +1,4 @@
+entry,chain,helix_start,helix_end,length,residues_in_trace,called,detected
+1BPI,A,3,6,4,4,0,false
+1BPI,A,8,9,2,2,0,false
+1BPI,A,48,55,8,8,3,false

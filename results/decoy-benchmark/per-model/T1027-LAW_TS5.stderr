@@ -1,0 +1,2 @@
+entry=LAW_TS5 chains=  traces=1 slices=64 max_k=11 interior_max_k=11 interior_multipass_fraction=0.500000
+residual entry=LAW_TS5 chain=  windows=156 helical=71 fraction=0.4551

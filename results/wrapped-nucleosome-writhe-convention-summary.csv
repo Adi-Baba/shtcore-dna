@@ -1,0 +1,4 @@
+estimand,n,mean_turns,ci_low,ci_high
+open_edge_delta,10,0.608511,0.553565,0.660806
+tangent_extension_2x_delta,10,-0.239441,-0.279992,-0.200883
+indicatrix_homotopy_40_delta,10,-0.341739,-0.397518,-0.265879

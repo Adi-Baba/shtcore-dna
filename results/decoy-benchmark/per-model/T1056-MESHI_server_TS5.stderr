@@ -1,0 +1,2 @@
+entry=MESHI_SERVER_TS5 chains=  traces=1 slices=64 max_k=18 interior_max_k=18 interior_multipass_fraction=0.656250
+residual entry=MESHI_SERVER_TS5 chain=  windows=155 helical=17 fraction=0.1097

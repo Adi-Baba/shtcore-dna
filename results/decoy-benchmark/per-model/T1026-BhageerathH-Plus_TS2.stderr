@@ -1,0 +1,2 @@
+entry=BHAGEERATHH-PLUS_TS2 chains=  traces=1 slices=64 max_k=17 interior_max_k=17 interior_multipass_fraction=1.000000
+residual entry=BHAGEERATHH-PLUS_TS2 chain=  windows=160 helical=5 fraction=0.0312

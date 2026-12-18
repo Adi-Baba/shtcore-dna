@@ -1,0 +1,11 @@
+entry,chain,helix_start,helix_end,length,residues_in_trace,called,detected
+1MBN,A,4,17,14,14,14,true
+1MBN,A,21,35,15,15,13,true
+1MBN,A,37,41,5,5,0,false
+1MBN,A,44,47,4,4,0,false
+1MBN,A,52,57,6,6,3,true
+1MBN,A,59,76,18,18,17,true
+1MBN,A,83,92,10,10,10,true
+1MBN,A,93,97,5,5,3,true
+1MBN,A,101,118,18,18,15,true
+1MBN,A,125,149,25,25,25,true

@@ -1,0 +1,2 @@
+entry=MASS_TS5 chains=  traces=1 slices=64 max_k=10 interior_max_k=9 interior_multipass_fraction=0.781250
+residual entry=MASS_TS5 chain=  windows=160 helical=22 fraction=0.1375

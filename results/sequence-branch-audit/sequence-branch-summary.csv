@@ -1,0 +1,11 @@
+entry,structure_class,chains,unique_slice_rows,mapped_slice_rows,coverage_fraction,ambiguous_slice_rows,max_branch_candidates,candidate_energy_rows,interpretation
+1B94,restriction-enzyme DNA,C:D,128,106,0.828125,0,1,106,static joined profile; no external label
+1ZET,polymerase DNA,T:P,128,98,0.765625,0,1,98,static joined profile; no external label
+4FLW,polymerase DNA,P:T,128,100,0.781250,0,1,100,static joined profile; no external label
+4IX7,BEN DNA,C:D,128,106,0.828125,0,1,106,static joined profile; no external label
+2BAM,BamHI DNA,C:D,128,110,0.859375,0,1,110,static joined profile; no external label
+1F0O,PvuII DNA,C:D,128,110,0.859375,0,1,110,static joined profile; no external label
+2F5P,MutM DNA,C:D,128,94,0.734375,0,1,94,static joined profile; no external label
+3O62,nucleosome,I:J,128,120,0.937500,118,9,474,mixed orientation; all branch candidates retained
+1KX4,nucleosome,I:J,128,122,0.953125,120,10,482,mixed orientation; all branch candidates retained
+1KX5,nucleosome,I:J,128,124,0.968750,122,10,492,mixed orientation; all branch candidates retained

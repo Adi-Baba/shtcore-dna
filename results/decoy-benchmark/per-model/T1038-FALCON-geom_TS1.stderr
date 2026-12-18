@@ -1,0 +1,2 @@
+entry=FALCON-GEOM_TS1 chains=  traces=1 slices=64 max_k=12 interior_max_k=12 interior_multipass_fraction=0.968750
+residual entry=FALCON-GEOM_TS1 chain=  windows=187 helical=15 fraction=0.0802

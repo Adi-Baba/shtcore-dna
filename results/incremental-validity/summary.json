@@ -1,0 +1,78 @@
+{
+  "protocol": "docs/incremental-validity-study.md",
+  "seed": 20261204,
+  "window": [
+    10,
+    25
+  ],
+  "baseline_features": [
+    "mean_curvature",
+    "log_length",
+    "log_length_sq"
+  ],
+  "candidate_features": [
+    "log1p_prominence",
+    "curvature_sd",
+    "torsion_abs_mean",
+    "bend_direction_coherence"
+  ],
+  "lambda": 1.0,
+  "cohort": {
+    "eligible_ok_in_window": 1938,
+    "analyzed": 1938,
+    "discovery": 954,
+    "validation": 984,
+    "validation_complexed": 781,
+    "validation_free": 203
+  },
+  "power_gate": {
+    "powered": true,
+    "min_validation_complexed": 200,
+    "min_validation_free": 100
+  },
+  "primary": {
+    "baseline_auc": 0.7902524867070763,
+    "candidate_auc": 0.8421942312180292,
+    "delta_auc": 0.0519417445109529,
+    "ci_low": 0.03213594429688823,
+    "ci_high": 0.07189499527670533,
+    "bootstrap_reps_valid": 5000,
+    "permutation_p": 0.010994502748625687,
+    "min_delta_auc": 0.03
+  },
+  "secondary": {
+    "delta_brier": -0.013207912609373082,
+    "delta_log_loss": -0.02522633195944618,
+    "baseline_brier": 0.13642062247902478,
+    "candidate_brier": 0.1232127098696517,
+    "stratified": {
+      "10-15": {
+        "n": 626,
+        "complexed": 432,
+        "free": 194,
+        "delta_auc": 0.1024484536082475
+      },
+      "16-25": {
+        "n": 358,
+        "complexed": 349,
+        "free": 9,
+        "delta_auc": -0.10633556192295446
+      }
+    }
+  },
+  "ablations": {
+    "length_only_auc": 0.78396397191929,
+    "curvature_only_auc": 0.5046138902379796
+  },
+  "candidate_weights": {
+    "intercept": 2.1716215340612526,
+    "mean_curvature": 0.2695448337790436,
+    "log_length": 1.0584921479531375,
+    "log_length_sq": 1.1711450621300505,
+    "log1p_prominence": -0.7078954150478345,
+    "curvature_sd": 0.06283251988636192,
+    "torsion_abs_mean": 0.2176587807464089,
+    "bend_direction_coherence": 0.19077090314070025
+  },
+  "verdict": "PASS"
+}

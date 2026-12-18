@@ -1,0 +1,27 @@
+kink-lineage: 5999 files, 4 threads, prefix results/kink-lineage/cohort
+kink-lineage: 250/5999
+kink-lineage: 500/5999
+kink-lineage: 750/5999
+kink-lineage: 1000/5999
+kink-lineage: 1250/5999
+kink-lineage: 1500/5999
+kink-lineage: 1750/5999
+kink-lineage: 2000/5999
+kink-lineage: 2250/5999
+kink-lineage: 2500/5999
+kink-lineage: 2750/5999
+kink-lineage: 3000/5999
+kink-lineage: 3250/5999
+kink-lineage: 3500/5999
+kink-lineage: 3750/5999
+kink-lineage: 4000/5999
+kink-lineage: 4250/5999
+kink-lineage: 4500/5999
+kink-lineage: 4750/5999
+kink-lineage: 5000/5999
+kink-lineage: 5250/5999
+kink-lineage: 5500/5999
+kink-lineage: 5750/5999
+kink-lineage: wrote 5999 structures (3513 ok, 3386 kink-present) and 1139 events
+kink-lineage: structures results/kink-lineage/cohort-structures.csv
+kink-lineage: events results/kink-lineage/cohort-events.csv

@@ -1,0 +1,2 @@
+joined target=T1026 models=100 missing=0 native_fraction=0.0224
+spearman target=T1026 n=100 rho=-0.2841 ci=[-0.4779,-0.0752] verdict=supports

@@ -1,0 +1,2 @@
+entry=FALCON-DEEPFOLDER_TS2 chains=  traces=1 slices=64 max_k=16 interior_max_k=16 interior_multipass_fraction=0.250000
+residual entry=FALCON-DEEPFOLDER_TS2 chain=  windows=252 helical=84 fraction=0.3333

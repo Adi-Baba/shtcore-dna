@@ -1,0 +1,4 @@
+entry,chain,helix_start,helix_end,length,residues_in_trace,called,detected
+1CRN,A,7,17,11,11,8,true
+1CRN,A,23,30,8,8,0,false
+1CRN,A,42,44,3,3,0,false

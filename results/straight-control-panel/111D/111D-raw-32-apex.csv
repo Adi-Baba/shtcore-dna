@@ -1,0 +1,3 @@
+entry_id,window_index,max_k,slice_indices,strand_index,min_segment_index,max_segment_index,interval_count,component_hit_count,ambiguous_component_hit_count,event_kinds
+111D,0,5,22,0,4,4,1,2,0,continuation|death|isolated|birth
+111D,0,5,22,1,8,8,1,2,0,continuation|death|isolated|birth

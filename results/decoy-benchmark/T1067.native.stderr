@@ -1,0 +1,2 @@
+entry=T1067 chains=  traces=1 slices=64 max_k=14 interior_max_k=14 interior_multipass_fraction=1.000000
+residual entry=T1067 chain=  windows=209 helical=19 fraction=0.0909

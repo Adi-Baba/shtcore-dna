@@ -1,0 +1,10 @@
+entry,chain,helix_start,helix_end,length,residues_in_trace,called,detected
+1GFL,A,5,8,4,4,0,false
+1GFL,A,57,60,4,4,0,false
+1GFL,A,69,71,3,3,0,false
+1GFL,A,72,72,1,1,0,false
+1GFL,A,74,75,2,2,0,false
+1GFL,A,76,81,6,6,0,false
+1GFL,A,83,86,4,4,0,false
+1GFL,A,156,158,3,3,0,false
+1GFL,A,194,197,4,4,0,false

@@ -1,0 +1,17 @@
+entry_id,axis_choice,slice_index,height_angstrom,k,intersection_count,component_hit_count,ambiguous_component_hit_count,event_kinds,contour_intervals
+1IHF,Pca,0,-45.094954959,2,2,0,0,birth,s1:2-3@0.932591;s1:4-5@0.309910
+1IHF,Pca,1,-41.204757393,3,3,3,0,split|continuation|birth,s0:32-33@0.848129;s1:1-2@0.721555;s1:5-6@0.347690
+1IHF,Pca,2,-37.314559828,4,5,3,0,birth|split|merge|continuation,s0:24-25@0.540478;s0:25-26@0.858272;s0:32-33@0.085852;s1:0-1@0.916306;s1:6-7@0.096497
+1IHF,Pca,3,-33.424362262,5,5,5,0,continuation|isolated|merge|death,s0:23-24@0.426647;s0:27-28@0.258339;s0:31-32@0.197265;s1:0-1@0.221472;s1:6-7@0.791665
+1IHF,Pca,4,-29.534164697,4,6,4,0,continuation|birth|merge|isolated,s0:22-23@0.675374;s0:28-29@0.645760;s0:30-31@0.142502;s1:7-8@0.623297;s1:11-12@0.349350;s1:12-13@0.088981
+1IHF,Pca,5,-25.643967131,3,2,2,0,continuation|death,s0:22-23@0.007632;s1:12-13@0.770269
+1IHF,Pca,6,-21.753769566,2,1,1,0,continuation,s0:21-22@0.360641
+1IHF,Pca,7,-17.863572001,1,1,1,0,merge,s0:20-21@0.506743
+1IHF,Pca,8,-13.973374435,1,1,1,0,continuation,s0:19-20@0.228376
+1IHF,Pca,9,-10.083176870,1,1,1,0,continuation,s0:17-18@0.783253
+1IHF,Pca,10,-6.192979304,1,1,1,0,continuation,s0:16-17@0.630871
+1IHF,Pca,11,-2.302781739,1,1,1,0,continuation,s0:15-16@0.727173
+1IHF,Pca,12,1.587415826,3,2,2,0,continuation|birth,s0:0-1@0.200130;s0:14-15@0.912756
+1IHF,Pca,13,5.477613392,4,4,4,0,death|isolated|continuation,s0:0-1@0.853967;s0:6-7@0.524116;s0:9-10@0.751420;s0:14-15@0.006739
+1IHF,Pca,14,9.367810957,3,4,2,0,isolated|death,s0:1-2@0.587456;s0:5-6@0.582532;s0:11-12@0.156102;s0:13-14@0.033637
+1IHF,Pca,15,13.258008523,1,2,0,0,isolated,s0:2-3@0.906228;s0:4-5@0.369952
