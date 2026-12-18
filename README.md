@@ -242,8 +242,16 @@ blocked or unverified, so none is yet admitted to SHT
 
 ## Test
 
+The test suites run from a clean checkout. Replaying the structural studies
+requires the external coordinate collections referenced in their reports.
+The [decoy benchmark](results/decoy-benchmark/decoy-benchmark.md) includes
+the scores and runner. To rerun it, place CASP14 inputs in
+`data/casp14/targets/` and `data/casp14/srv/` and supply TMalign at
+`data/decoys/3DRobot1.0/bin/TMalign`.
+
 ```text
-cargo test --all-targets
+cargo test --workspace --all-targets --locked
+python3 -m pytest -q scripts
 cargo clippy --all-targets -- -D warnings
 cargo fmt --check
 ```

@@ -1,0 +1,11 @@
+/target
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Downloaded CASP14 inputs and third-party executables. Keep derived CSVs.
+/data/casp14/*.tar.gz
+/data/casp14/srv/
+/data/casp14/targets/
+/data/decoys/3DRobot1.0.tar.bz2
+/data/decoys/3DRobot1.0/
